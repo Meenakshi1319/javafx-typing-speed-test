@@ -1,18 +1,18 @@
-## Getting Started
+# JavaFX Typing Speed Test
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A desktop application built using JavaFX to test typing speed.
 
-## Folder Structure
+## Features
+- Typing speed (WPM) calculation
+- JavaFX UI with FXML
+- Event-driven controller logic
 
-The workspace contains two folders by default, where:
+## Tech Stack
+- Java 24
+- JavaFX
+- VS Code
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## How to Run
+1. Clone repository
+2. Configure JavaFX VM arguments
+3. Run `Main.java`
